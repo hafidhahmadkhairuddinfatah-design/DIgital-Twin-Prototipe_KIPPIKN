@@ -9,7 +9,7 @@ import { setupUkur } from './ukur.js'
 
 // Impor Token Cesium Ion dari variabel lingkungan Vite
 Cesium.Ion.defaultAccessToken = import.meta.env.VITE_ION_TOKEN
-const TERRAIN_ASSET_ID = 6263964
+const TERRAIN_ASSET_ID = 6263964 // UBAH SESUAI KODE ASET
 
 const rect = Cesium.Rectangle.fromDegrees(116.695932339, -0.988091877, 116.722460743, -0.957119105)
 
