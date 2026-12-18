@@ -1,0 +1,212 @@
+[
+    {
+      "id": "B-001",
+      "nama": "Istana Negara",
+      "jenis": "Perkantoran",
+      "tinggi": 40.0,
+      "file": "istana presiden_centered.glb",
+      "lon": 116.69790,
+      "lat": -0.96116,
+      "heading": 90
+    },
+    {
+      "id": "B-002",
+      "nama": "Kantor Otoritas IKN",
+      "jenis": "Perkantoran",
+      "tinggi": 40.0,
+      "file": "gedung oikn_centered.glb",
+      "lon": 116.70946,
+      "lat": -0.97471,
+      "heading": 90
+    },
+    {
+      "id": "B-003",
+      "nama": "Masjid IKN",
+      "jenis": "Tempat Ibadah",
+      "tinggi": 65.0,
+      "file": "masjid.glb",
+      "lon": 116.71927,
+      "lat": -0.97933,
+      "heading": 90
+    },
+    {
+      "id": "B-004",
+      "nama": "Monumen IKN",
+      "jenis": "Monumen",
+      "tinggi": 6.0,
+      "file": "dpr.glb",
+      "lon": 116.70705,
+      "lat": -0.97715,
+      "heading": 90
+    },
+    {
+      "id": "B-005",
+      "nama": "Gedung Bank Indonesia",
+      "jenis": "Perkantoran",
+      "tinggi": 30.0,
+      "file": "Gedung BI.glb",
+      "lon": 116.70353,
+      "lat": -0.96300,
+      "heading": 90
+    },
+    {
+      "id": "B-006",
+      "nama": "RS Kementerian Kesehatan",
+      "jenis": "Fasilitas Umum",
+      "tinggi": 47.0,
+      "file": "rs kemenkes.glb",
+      "lon": 116.70397,
+      "lat": -0.97122,
+      "heading": 90
+    },
+    {
+      "id": "B-007",
+      "nama": "Gereja",
+      "jenis": "Fasilitas Umum",
+      "tinggi": 55.0,
+      "file": "gereja.glb",
+      "lon": 116.71838,
+      "lat": -0.98064,
+      "heading": 90
+    },
+    {
+      "id": "B-008",
+      "nama": "Rumah Jabatan Menteri 1",
+      "jenis": "Perumahan",
+      "tinggi": 34.0,
+      "file": "menteri 1.glb",
+      "lon": 116.70313,
+      "lat": -0.97575,
+      "heading": 90
+    },
+    {
+      "id": "B-009",
+      "nama": "Rusun ASN 4",
+      "jenis": "Perumahan",
+      "tinggi": 51.0,
+      "file": "rusun asn 4.glb",
+      "lon": 116.69907,
+      "lat": -0.97488,
+      "heading": 90
+    },
+    {
+      "id": "B-010",
+      "nama": "Rumah Jabatan Menteri 2",
+      "jenis": "Perumahan",
+      "tinggi": 34.0,
+      "file": "rumah jabatan menteri_2.glb",
+      "lon": 116.70183,
+      "lat": -0.97764,
+      "heading": 90
+    },
+    {
+      "id": "B-011",
+      "nama": "Gedung PUPR",
+      "jenis": "Perkantoran",
+      "tinggi": 44.0,
+      "file": "gedung pupr.glb",
+      "lon": 116.70060,
+      "lat": -0.95974,
+      "heading": 90
+    },
+    {
+      "id": "B-012",
+      "nama": "IPAL IKN",
+      "jenis": "Perkantoran",
+      "tinggi": 10,
+      "file": "ipal ikn.glb",
+      "lon": 116.70992,
+      "lat": -0.98387,
+      "heading": 90
+    },
+    {
+      "id": "B-013",
+      "nama": "TPST KIPP IKN",
+      "jenis": "Perkantoran",
+      "tinggi": 38,
+      "file": "tpst kipp ikn.glb",
+      "lon": 116.70686,
+      "lat": -0.98661,
+      "heading": 90
+    },
+    {
+      "id": "B-014",
+      "nama": "RS Hermina",
+      "jenis": "Fasilitas Umum",
+      "tinggi": 25,
+      "file": "rs hermina.glb",
+      "lon": 116.71284,
+      "lat": -0.97121,
+      "heading": 90
+    },
+    {
+      "id": "B-015",
+      "nama": "Swissotel Hotel",
+      "jenis": "Hotel",
+      "tinggi": 44,
+      "file": "swissotel hotel.glb",
+      "lon": 116.70992,
+      "lat": -0.97019,
+      "heading": 90
+    },
+    {
+      "id": "B-016",
+      "nama": "Rusun ASN 5",
+      "jenis": "Perumahan",
+      "tinggi": 51,
+      "file": "rusun asn 5.glb",
+      "lon": 116.70799,
+      "lat": -0.96872,
+      "heading": 90
+    },
+    {
+      "id": "B-017",
+      "nama": "Rusun ASN 1",
+      "jenis": "Perumahan",
+      "tinggi": 52,
+      "file": "rusun asn 1.glb",
+      "lon": 116.69691,
+      "lat": -0.97364,
+      "heading": 90
+    },
+    {
+      "id": "B-018",
+      "nama": "Sekolah",
+      "jenis": "Fasilitas Umum",
+      "tinggi": 31,
+      "file": "sekolah.glb",
+      "lon": 116.69697,
+      "lat": -0.97242,
+      "heading": 90
+    },
+    {
+      "id": "B-019",
+      "nama": "Qubika Hotel",
+      "jenis": "Hotel",
+      "tinggi": 26,
+      "file": "qubika hotel.glb",
+      "lon": 116.69808,
+      "lat": -0.97143,
+      "heading": 90
+    },
+    {
+      "id": "B-020",
+      "nama": "Kemenko IKN",
+      "jenis": "Perkantoran",
+      "tinggi": 44,
+      "file": "kemenko.glb",
+      "lon": 116.69986,
+      "lat": -0.96669,
+      "heading": 90
+    },
+    {
+      "id": "B-021",
+      "nama": "Gedung ASN 2",
+      "jenis": "Perumahan",
+      "tinggi": 64,
+      "file": "Gedung ASN 2_revisi.glb",
+      "lon": 116.70051,
+      "lat": -0.97332,
+      "heading": 90
+    }
+]

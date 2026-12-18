@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <title>Kembaran Digital KIPP IKN</title>
+  </head>
+  <body>
+    <div id="cesiumContainer"></div>
+
+    <aside id="panel" aria-label="Panel kontrol">
+      <header>
+        <div>
+          <h1>Kembaran Digital KIPP IKN</h1>
+          <p>Pemantauan kawasan secara langsung</p>
+        </div>
+        <button id="collapse" type="button" aria-expanded="true" aria-label="Ciutkan panel"></button>
+      </header>
+
+      <div class="body">
+        <section>
+          <h2>Peta dasar</h2>
+          <label class="row"><span>Foto udara KIPP</span><input type="radio" name="dasar" value="foto" checked /></label>
+          <label class="row"><span>Peta jalan</span><input type="radio" name="dasar" value="osm" /></label>
+          <label class="row"><span>Satelit</span><input type="radio" name="dasar" value="sentinel" /></label>
+        </section>
+        
+        <section>
+          <h2>Lapisan</h2>
+          <label class="row"><span>Hillshade</span><input id="l-hillshade" type="checkbox" role="switch" /></label>
+          <label class="row"><span>Kemiringan lereng</span><input id="l-slope" type="checkbox" role="switch" /></label>
+          <label class="row"><span>Bangunan 3D</span><input id="l-bangunan" type="checkbox" role="switch" /></label>
+          <label class="row"><span>Kualitas udara</span><input id="l-aq" type="checkbox" role="switch" /></label>
+          <label class="row"><span>Cuaca</span><input id="l-cuaca" type="checkbox" role="switch" /></label>
+          <label class="row"><span>Lalu lintas</span><input id="l-traffic" type="checkbox" role="switch" /></label>
+        </section>
+
+        <section>
+          <h2>Cuaca Terkini</h2>
+          <dl id="cuaca" class="cuaca"><p class="hint">Memuat…</p></dl>
+        </section>
+
+        <section>
+          <h2>Tampilan</h2>
+          <label class="slider"><span>Transparansi foto udara <output id="o-opacity">100%</output></span>
+            <input id="s-opacity" type="range" min="0" max="100" value="100" /></label>
+        </section>
+
+        <section>
+          <h2>Kamera</h2>
+          <div class="aksi">
+            <button type="button" id="c-home">Kembali ke tampilan utama</button>
+          </div>
+        </section>
+
+        <section>
+          <h2>Ukur</h2>
+          <div class="seg" role="group" aria-label="Alat ukur">
+            <button type="button" data-alat="jarak">Jarak</button>
+            <button type="button" data-alat="tinggi">Tinggi</button>
+            <button type="button" data-alat="luas">Luas</button>
+          </div>
+          <p id="u-petunjuk" class="hint">Pilih alat, lalu klik titik-titik di peta.</p>
+          <dl id="hasil" class="hasil"></dl>
+          <div class="aksi">
+            <button type="button" id="u-selesai">Selesai</button>
+            <button type="button" id="u-hapus">Hapus</button>
+          </div>
+        </section>
+
+        <section>
+          <h2>Legenda</h2>
+          <p class="cap">Kemiringan lereng</p>
+          <ul class="key">
+            <li><i style="--c:#1a9850"></i>0–5°</li>
+            <li><i style="--c:#a6d96a"></i>5–15°</li>
+            <li><i style="--c:#fee08b"></i>15–25°</li>
+            <li><i style="--c:#f46d43"></i>25–40°</li>
+            <li><i style="--c:#a50026"></i>&gt;40°</li>
+          </ul>
+          <p class="cap">Indeks kualitas udara (US AQI)</p>
+          <div class="scale">
+            <i style="--c:#00c853"></i><i style="--c:#ffd600"></i><i style="--c:#ff9100"></i>
+            <i style="--c:#e53935"></i><i style="--c:#8e24aa"></i><i style="--c:#7e0023"></i>
+          </div>
+          <div class="scale-l"><span>Baik</span><span>Berbahaya</span></div>
+          <p class="cap">Kecepatan lalu lintas</p>
+          <ul class="key">
+            <li><i style="--c:#00c853"></i>Lancar</li>
+            <li><i style="--c:#ffab00"></i>Padat</li>
+            <li><i style="--c:#e53935"></i>Macet</li>
+          </ul>
+          <p class="hint">Klik titik atau garis di peta untuk melihat detail datanya.</p>
+        </section>
+      </div>
+
+      <footer id="status" aria-live="off">Gerakkan kursor di atas peta</footer>
+    </aside>
+
+    <div id="loading" role="status"><span></span>Memuat peta…</div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
