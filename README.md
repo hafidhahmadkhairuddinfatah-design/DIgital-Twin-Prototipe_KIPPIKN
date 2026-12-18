@@ -1,12 +1,20 @@
 # Kembaran Digital KIPP IKN
 
 Prototipe Digital Twin Kawasan Inti Pusat Pemerintahan (KIPP) Ibu Kota Nusantara berbasis CesiumJS.
-Tugas: Kembaran Digital (Digital Twin). Kelompok: *(isi nama anggota)*.
+
+Kontributor:
+
+IDA WAYAN WIJA NUGRAHA          24/534046/TK/59184
+
+BACHTIAR JIWANDONO EKO WIBOWO   24/535953/TK/59483
+
+HAFIDH AHMAD KHAIRUDDIN FATAH   24/538976/TK/59774
+
+AHMAD GHONI SYUKUR              24/543360/TK/60376
 
 ## Tautan
-- Laporan: *(isi tautan)*
-- Video demonstrasi: *(isi tautan)*
-- Dataset (Google Drive): *(isi tautan)*
+- Video demonstrasi Digital Twin: https://youtu.be/-c0QJjV_Vh8
+- Dataset (Google Drive): https://drive.google.com/drive/folders/10zd01rzQKSxt7HK_KNDAO15WjqtBiBCt?usp=drive_link
 
 ## Fitur
 - Orthophoto, terrain 3D dari DTM, dan peta dasar (OSM, Sentinel-2)
@@ -63,10 +71,6 @@ src/
 ├── style.css
 └── dynamic/         airQuality.js, cuaca.js, traffic.js
 ```
-
-## Pengolahan data
-*(Ringkas metodologi dan tautkan ke laporan: pemeriksaan CRS dan referensi tinggi, filtering dan klasifikasi
-ground/non-ground, pembuatan DTM dan DSM, hillshade dan slope, footprint dan tinggi bangunan, pembuatan tile.)*
 
 ## Keterbatasan
 - Open-Meteo adalah model berkisi (bukan sensor di lokasi), sehingga titik berdekatan bisa bernilai sama.
